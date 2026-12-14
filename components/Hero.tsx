@@ -58,7 +58,7 @@ export default function Hero() {
         </h1>
 
         <p className="font-mono text-[12px]  tracking-widest text-[#737373] ">
-          I am a Software Engineer passionate about creating structured, practical solutions by transforming ambiguous ideas. I would like to spend my free time volunteering or sketching on a digital canvas. I warmly welcome you to my portfolio. Have fun!
+          I am a Software Engineer passionate about creating structured, practical solutions by transforming ambiguous ideas. I would like to spend my free time volunteering or sketching on a digital canvas. I warmly welcome you to my portfolio.
         </p>
       </div>
     </section>
